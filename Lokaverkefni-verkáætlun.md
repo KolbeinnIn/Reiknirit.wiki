@@ -1,1 +1,6 @@
 Verkáætlun
+
+Byrjum með heildunar fallið úr fyrra verkefni ,breyttum því í diffrum. Gerum einfallt flatarmál milli falla án sin,cos og tan.
+Við byggjum ofan á það með því að passa að það sé notuð "U og V reglan" og að sin,cos og tan séu líka til staðar.
+Seinna meir bætum við rúmmáli snúða.
+Heilda fall, Flatarmál milli falla, Diffra fall, Rúmmál snúða
