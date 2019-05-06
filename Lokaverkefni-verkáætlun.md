@@ -1,12 +1,9 @@
-Verkáætlun
-
-Byrjum með heildunar fallið úr fyrra verkefni, breyttum því í diffrum. Gerum einfalt flatarmál milli falla án sin,cos og tan.<br>
-Við byggjum ofan á það með því að passa að það sé notuð "U og V reglan" og að sin,cos og tan séu líka til staðar.
-Seinna meir bætum við rúmmáli snúða.<br>
-<br>
-***
-
 **Verkáætlun:**<br>
-* breyta fyrra heildunar forritinu yfir í diffrun, einfalt
-* bæta inn fleiri diffrunar-reglum og formúlum
+* !ATH, sjá verkefnalýsingu [hér](https://github.com/KolbeinnIn/Reiknirit/wiki/Lokaverkefni) fyrst.
+* Breyta fyrra heildunar forritinu yfir í einfalda diffrun.
+* Bæta inn fleiri diffrunar-reglum og formúlum.
+  * "U og V" 
+  * sin, cos, tan, cot, ln með keðjureglunni.
+* Útfæra fall sem reiknar rúmmál snúða.
+* Betrumbæta upprunalegu heildunina (ekki reikningin sjálfan heldur hvernig útkoman er skrifuð)
 
