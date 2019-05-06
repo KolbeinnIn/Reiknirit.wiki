@@ -13,7 +13,7 @@ Föttuðum að þegar diffrunin þurfti að nota keðjuregluna virkaði bara á 
 
 **04-05.05**<br>
 Bætt inn rúmmáli snúða og breyttum fundamental leiðinni sem við tökum inn fall fyrir heildunina, aðallega fyrir rúmmál og flatarmál milli tveggja falla.<br>
-Gerðum einnig allskonar lítil tweaks við kóðann t.d. í stað þess að sleppa því að taka "*" fyrir framan "-" aftast þegar dæmi sem þurfti keðjuregluna settum við bara sviga í staðinn, dæmi: sin(-x2) yrði cos(-x2)-2x en þarna vantar * á milli þannig útkoman væri cos(-x2)(-2x), það reyndist erfitt að taka út "*" bara á ákveðnum stöðum.<br>
+Gerðum einnig allskonar lítil tweaks við kóðann t.d. í stað þess að sleppa því að taka * fyrir framan - aftast þegar dæmi sem þurfti keðjuregluna settum við bara sviga í staðinn, dæmi: sin(-x2) yrði cos(-x2)-2x en þarna vantar * á milli þannig útkoman væri cos(-x2)(-2x), það reyndist erfitt að taka út "*" bara á ákveðnum stöðum.<br>
 Verkefni klárað.
 
 **06.05**<br>
