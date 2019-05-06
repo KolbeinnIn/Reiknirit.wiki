@@ -8,5 +8,6 @@ Hægt á að vera að velja eitt af eftirfarandi:<br>
 * Finna flatarmál á milli tveggja falla.<br>
 * Diffra fall.<br>
 * Finna rúmmál snúðs.<br>
+<br>
 Eftir valið á að slá inn fall og forritið gerir það sem notandi valdi við fallið
 
