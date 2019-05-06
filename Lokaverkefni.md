@@ -9,5 +9,5 @@ Hægt á að vera að velja eitt af eftirfarandi:<br>
 * Diffra fall.<br>
 * Finna rúmmál snúðs.<br>
 <br>
-Eftir valið á að slá inn fall og forritið gerir það sem notandi valdi við fallið
+Eftir valið á að slá inn fall og forritið gerir það sem notandi valdi við fallið og skila réttu svari.
 
