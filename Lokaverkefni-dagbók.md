@@ -17,8 +17,8 @@ Gerðum einnig allskonar lítil tweaks við kóðann t.d. í stað þess að sle
 Verkefni klárað.
 
 **06.05**<br>
-Kóði commentaður aðeins meira og óþarfa print skipanir fyrir debugging teknar út.
+Kóði commentaður aðeins meira og óþarfa print skipanir fyrir debugging teknar út.<br>
 
-
-
+**07.05**<br>
+Minor bug í rúmmál snúða lagað.
 
